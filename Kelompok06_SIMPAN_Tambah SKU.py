@@ -1,9 +1,4 @@
 # Kelompok01_SIMPAN_Bagian2.py
-# BAGIAN 2 - ANGGOTA 2: Menu 2 (Tambah SKU baru)
-#
-# File ini versi mandiri agar bagian Anda bisa dijalankan sendiri.
-# Kode menu 2 di dalamnya identik dengan file utama Kelompok01_SIMPAN.py.
-# Kerangka (data awal, while, menu 7) hanya dipinjam dari Bagian 1 supaya bisa jalan.
 
 sku = ["BRG-001", "BRG-002", "BRG-003", "BRG-004", "BRG-005"]
 data = [[120, 50, 85000],
